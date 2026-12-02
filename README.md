@@ -56,4 +56,19 @@ On Windows:
 
 `run.sh` Convenience script for running the pipeline (Linux/macOS).
 
-`docs/` Contains sample execution log for proof of execution.
+`docs/execution_log.txt` is the full console log of the GPU run, used as proof of execution.
+
+`output/` holds every processed image from that run, plus `processing_log.txt` with the timing for each image.
+
+`notebooks/run_in_colab.ipynb` reproduces the run on a free Google Colab T4 GPU.
+
+## Results (Tesla T4, Google Colab)
+
+The program processed all 38 of 38 images with no failures, writing 152 output images in 19.2 s.
+The average time per image was about 140 ms at 512×512, about 540 ms at 1024×1024 and 2.8 s at 2250×2250,
+or 475 ms per image overall. Each image's time includes writing its four output PNGs on the CPU.
+See [docs/execution_log.txt](docs/execution_log.txt) for the full run.
+
+| Grayscale | Gaussian blur | Sobel edges | Enhanced |
+|---|---|---|---|
+| ![](output/2.1.01_grayscale.png) | ![](output/2.1.01_blur.png) | ![](output/2.1.01_edge.png) | ![](output/2.1.01_enhanced.png) |

@@ -1,0 +1,363 @@
+
+╔═══════════════════════════════════════════════════════════════╗
+║     CUDA Aerial Image Processing Pipeline                     ║
+║     GPU-Accelerated Image Processing for Large Datasets       ║
+╚═══════════════════════════════════════════════════════════════╝
+
+[INFO] CUDA Version: 13.0
+[INFO] GPU Detected: Tesla T4
+
+[INFO] Building project...
+-- The CXX compiler identification is GNU 13.3.0
+-- The CUDA compiler identification is NVIDIA 13.0.88 with host compiler GNU 13.3.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Detecting CUDA compiler ABI info
+-- Detecting CUDA compiler ABI info - done
+-- Check for working CUDA compiler: /usr/local/cuda/bin/nvcc - skipped
+-- Detecting CUDA compile features
+-- Detecting CUDA compile features - done
+-- Found CUDAToolkit: /usr/local/cuda/targets/x86_64-linux/include;/usr/local/cuda/targets/x86_64-linux/include/cccl (found version "13.0.88")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Configuring done (4.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /content/Cuda_At_Scale_For_Enterprise_Project/build
+[ 25%] Building CUDA object CMakeFiles/cuda_image_processor.dir/src/main.cu.o
+[ 50%] Building CXX object CMakeFiles/cuda_image_processor.dir/src/image_utils.cpp.o
+[ 75%] Linking CUDA device code CMakeFiles/cuda_image_processor.dir/cmake_device_link.o
+[100%] Linking CXX executable bin/cuda_image_processor
+[100%] Built target cuda_image_processor
+[SUCCESS] Build completed successfully!
+
+[INFO] Found 38 images in /content/Cuda_At_Scale_For_Enterprise_Project/aerials
+[INFO] Running: /content/Cuda_At_Scale_For_Enterprise_Project/build/bin/cuda_image_processor -i /content/Cuda_At_Scale_For_Enterprise_Project/aerials -o /content/Cuda_At_Scale_For_Enterprise_Project/output -m all -v
+
+
+╔═══════════════════════════════════════════════════════════════╗
+║     CUDA Aerial Image Processing Pipeline                     ║
+║     GPU-Accelerated Image Processing for Large Datasets       ║
+╚═══════════════════════════════════════════════════════════════╝
+
+GPU Device: Tesla T4
+  Compute Capability: 7.5
+  Total Global Memory: 14912 MB
+  Multiprocessors: 40
+
+Processing Configuration:
+  Input directory: /content/Cuda_At_Scale_For_Enterprise_Project/aerials
+  Output directory: /content/Cuda_At_Scale_For_Enterprise_Project/output
+  Processing mode: all
+  Images to process: 38
+  Blur radius: 3
+
+Processing images...
+═══════════════════════════════════════════════════════════════
+[1/38] 2.1.01.png
+  Loaded: 512x512 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.01_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.01_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.01_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.01_enhanced.png
+  Processing time: 147.052 ms
+[2/38] 2.1.02.png
+  Loaded: 512x512 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.02_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.02_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.02_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.02_enhanced.png
+  Processing time: 143.397 ms
+[3/38] 2.1.03.png
+  Loaded: 512x512 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.03_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.03_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.03_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.03_enhanced.png
+  Processing time: 128.581 ms
+[4/38] 2.1.04.png
+  Loaded: 512x512 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.04_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.04_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.04_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.04_enhanced.png
+  Processing time: 139.619 ms
+[5/38] 2.1.05.png
+  Loaded: 512x512 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.05_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.05_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.05_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.05_enhanced.png
+  Processing time: 136.29 ms
+[6/38] 2.1.06.png
+  Loaded: 512x512 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.06_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.06_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.06_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.06_enhanced.png
+  Processing time: 136.029 ms
+[7/38] 2.1.07.png
+  Loaded: 512x512 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.07_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.07_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.07_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.07_enhanced.png
+  Processing time: 132.521 ms
+[8/38] 2.1.08.png
+  Loaded: 512x512 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.08_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.08_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.08_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.08_enhanced.png
+  Processing time: 136.038 ms
+[9/38] 2.1.09.png
+  Loaded: 512x512 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.09_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.09_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.09_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.09_enhanced.png
+  Processing time: 139.475 ms
+[10/38] 2.1.10.png
+  Loaded: 512x512 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.10_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.10_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.10_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.10_enhanced.png
+  Processing time: 133.305 ms
+[11/38] 2.1.11.png
+  Loaded: 512x512 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.11_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.11_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.11_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.11_enhanced.png
+  Processing time: 136.841 ms
+[12/38] 2.1.12.png
+  Loaded: 512x512 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.12_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.12_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.12_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.1.12_enhanced.png
+  Processing time: 211.819 ms
+[13/38] 2.2.01.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.01_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.01_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.01_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.01_enhanced.png
+  Processing time: 546.36 ms
+[14/38] 2.2.02.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.02_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.02_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.02_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.02_enhanced.png
+  Processing time: 545.241 ms
+[15/38] 2.2.03.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.03_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.03_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.03_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.03_enhanced.png
+  Processing time: 515.198 ms
+[16/38] 2.2.04.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.04_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.04_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.04_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.04_enhanced.png
+  Processing time: 512.462 ms
+[17/38] 2.2.05.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.05_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.05_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.05_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.05_enhanced.png
+  Processing time: 524.677 ms
+[18/38] 2.2.06.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.06_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.06_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.06_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.06_enhanced.png
+  Processing time: 482.995 ms
+[19/38] 2.2.07.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.07_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.07_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.07_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.07_enhanced.png
+  Processing time: 677.248 ms
+[20/38] 2.2.08.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.08_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.08_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.08_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.08_enhanced.png
+  Processing time: 709.754 ms
+[21/38] 2.2.09.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.09_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.09_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.09_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.09_enhanced.png
+  Processing time: 688.229 ms
+[22/38] 2.2.10.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.10_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.10_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.10_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.10_enhanced.png
+  Processing time: 701.003 ms
+[23/38] 2.2.11.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.11_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.11_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.11_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.11_enhanced.png
+  Processing time: 538.848 ms
+[24/38] 2.2.12.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.12_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.12_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.12_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.12_enhanced.png
+  Processing time: 503.359 ms
+[25/38] 2.2.13.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.13_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.13_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.13_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.13_enhanced.png
+  Processing time: 508.405 ms
+[26/38] 2.2.14.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.14_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.14_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.14_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.14_enhanced.png
+  Processing time: 532.221 ms
+[27/38] 2.2.15.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.15_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.15_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.15_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.15_enhanced.png
+  Processing time: 521.165 ms
+[28/38] 2.2.16.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.16_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.16_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.16_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.16_enhanced.png
+  Processing time: 496.422 ms
+[29/38] 2.2.17.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.17_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.17_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.17_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.17_enhanced.png
+  Processing time: 524.053 ms
+[30/38] 2.2.18.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.18_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.18_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.18_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.18_enhanced.png
+  Processing time: 517.243 ms
+[31/38] 2.2.19.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.19_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.19_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.19_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.19_enhanced.png
+  Processing time: 511.051 ms
+[32/38] 2.2.20.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.20_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.20_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.20_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.20_enhanced.png
+  Processing time: 506.818 ms
+[33/38] 2.2.21.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.21_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.21_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.21_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.21_enhanced.png
+  Processing time: 527.452 ms
+[34/38] 2.2.22.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.22_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.22_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.22_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.22_enhanced.png
+  Processing time: 516.893 ms
+[35/38] 2.2.23.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.23_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.23_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.23_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.23_enhanced.png
+  Processing time: 491.89 ms
+[36/38] 2.2.24.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.24_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.24_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.24_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/2.2.24_enhanced.png
+  Processing time: 546.229 ms
+[37/38] 3.2.25.png
+  Loaded: 1024x1024 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/3.2.25_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/3.2.25_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/3.2.25_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/3.2.25_enhanced.png
+  Processing time: 397.426 ms
+[38/38] wash-ir.png
+  Loaded: 2250x2250 (3 channels)
+  Saved grayscale: /content/Cuda_At_Scale_For_Enterprise_Project/output/wash-ir_grayscale.png
+  Saved blurred: /content/Cuda_At_Scale_For_Enterprise_Project/output/wash-ir_blur.png
+  Saved edges: /content/Cuda_At_Scale_For_Enterprise_Project/output/wash-ir_edge.png
+  Saved enhanced: /content/Cuda_At_Scale_For_Enterprise_Project/output/wash-ir_enhanced.png
+  Processing time: 2770.35 ms
+═══════════════════════════════════════════════════════════════
+
+Processing Summary:
+  Images processed: 38/38
+  Failed: 0
+  Total GPU processing time: 18034 ms
+  Total pipeline time: 19160 ms
+  Average time per image: 474.578 ms
+  Output saved to: /content/Cuda_At_Scale_For_Enterprise_Project/output
+
+Log file saved to: /content/Cuda_At_Scale_For_Enterprise_Project/output/processing_log.txt
+
+Done!
+
+
+[SUCCESS] Processing completed in 19.411s
+[INFO] Output saved to: /content/Cuda_At_Scale_For_Enterprise_Project/output
+[INFO] Generated 152 output images
+Wed Dec  2 12:38:58 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 580.82.07              Driver Version: 580.82.07      CUDA Version: 13.0     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |
+| N/A   54C    P0             27W /   70W |       0MiB /  15360MiB |      1%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+

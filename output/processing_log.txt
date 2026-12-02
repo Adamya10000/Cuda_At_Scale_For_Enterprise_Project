@@ -1,0 +1,52 @@
+CUDA Image Processing Log
+=========================
+
+GPU: Tesla T4
+Mode: all
+Blur Radius: 3
+
+2.1.01.png: 147.052 ms (SUCCESS)
+2.1.02.png: 143.397 ms (SUCCESS)
+2.1.03.png: 128.581 ms (SUCCESS)
+2.1.04.png: 139.619 ms (SUCCESS)
+2.1.05.png: 136.29 ms (SUCCESS)
+2.1.06.png: 136.029 ms (SUCCESS)
+2.1.07.png: 132.521 ms (SUCCESS)
+2.1.08.png: 136.038 ms (SUCCESS)
+2.1.09.png: 139.475 ms (SUCCESS)
+2.1.10.png: 133.305 ms (SUCCESS)
+2.1.11.png: 136.841 ms (SUCCESS)
+2.1.12.png: 211.819 ms (SUCCESS)
+2.2.01.png: 546.36 ms (SUCCESS)
+2.2.02.png: 545.241 ms (SUCCESS)
+2.2.03.png: 515.198 ms (SUCCESS)
+2.2.04.png: 512.462 ms (SUCCESS)
+2.2.05.png: 524.677 ms (SUCCESS)
+2.2.06.png: 482.995 ms (SUCCESS)
+2.2.07.png: 677.248 ms (SUCCESS)
+2.2.08.png: 709.754 ms (SUCCESS)
+2.2.09.png: 688.229 ms (SUCCESS)
+2.2.10.png: 701.003 ms (SUCCESS)
+2.2.11.png: 538.848 ms (SUCCESS)
+2.2.12.png: 503.359 ms (SUCCESS)
+2.2.13.png: 508.405 ms (SUCCESS)
+2.2.14.png: 532.221 ms (SUCCESS)
+2.2.15.png: 521.165 ms (SUCCESS)
+2.2.16.png: 496.422 ms (SUCCESS)
+2.2.17.png: 524.053 ms (SUCCESS)
+2.2.18.png: 517.243 ms (SUCCESS)
+2.2.19.png: 511.051 ms (SUCCESS)
+2.2.20.png: 506.818 ms (SUCCESS)
+2.2.21.png: 527.452 ms (SUCCESS)
+2.2.22.png: 516.893 ms (SUCCESS)
+2.2.23.png: 491.89 ms (SUCCESS)
+2.2.24.png: 546.229 ms (SUCCESS)
+3.2.25.png: 397.426 ms (SUCCESS)
+wash-ir.png: 2770.35 ms (SUCCESS)
+
+Summary:
+  Images processed: 38/38
+  Failed: 0
+  Total GPU processing time: 18034 ms
+  Total pipeline time: 19160 ms
+  Average time per image: 474.578 ms

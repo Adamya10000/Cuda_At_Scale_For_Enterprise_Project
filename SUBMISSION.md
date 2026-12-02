@@ -33,9 +33,18 @@ independently, so a 2D grid with one thread per pixel was the natural mapping.
   on other GPUs, so I now build for several architectures.
 * The grayscale kernel assumed 3 channels. I added a guard so that single-channel input passes through unchanged.
 
-**Results.** <!-- Fill in from docs/execution_log.txt: GPU name, images processed, total GPU time, average ms
-per image. --> The edge maps clearly outline roads, fields and buildings, and the blur and enhancement outputs
-look as expected. Most of the time per image is spent on CPU-side PNG decoding and encoding, not in the kernels.
+**Results.** The run used a Tesla T4 (compute capability 7.5, CUDA 13.0) on Google Colab. All 38 of 38 images
+were processed with no failures, producing 152 output images. The whole batch took 19.2 s.
+
+Average time per image:
+* 512×512 images: about 140 ms
+* 1024×1024 images: about 540 ms
+* the single 2250×2250 image: 2.8 s
+* overall: 475 ms
+
+The time grows roughly with pixel count, as expected for per-pixel kernels. The edge maps clearly outline roads, fields and buildings, and the blur and enhancement outputs
+look as expected. The per-image timer also covers writing the four PNGs to disk. Writing them on the CPU makes up
+most of each image's time, so the kernels themselves account for only a small share.
 
 **Lessons and next steps.** For simple per-pixel filters, data movement and I/O cost more than the computation
 itself. Next steps would be:
