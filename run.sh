@@ -26,7 +26,8 @@ set -e  # Exit on error
 
 # Configuration
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-EXECUTABLE="$SCRIPT_DIR/bin/cuda_image_processor"
+BUILD_DIR="$SCRIPT_DIR/build"
+EXECUTABLE="$BUILD_DIR/bin/cuda_image_processor"
 INPUT_DIR="$SCRIPT_DIR/aerials"
 OUTPUT_DIR="$SCRIPT_DIR/output"
 
@@ -125,7 +126,7 @@ build_project() {
     print_info "Building project..."
     cd "$SCRIPT_DIR"
     
-    if make; then
+    if cmake -S "$SCRIPT_DIR" -B "$BUILD_DIR" -DCMAKE_BUILD_TYPE=Release && cmake --build "$BUILD_DIR" -j; then
         print_success "Build completed successfully!"
     else
         print_error "Build failed!"
@@ -137,7 +138,7 @@ build_project() {
 clean_project() {
     print_info "Cleaning build artifacts..."
     cd "$SCRIPT_DIR"
-    make clean
+    rm -rf "$BUILD_DIR" "$OUTPUT_DIR"
     print_success "Clean completed!"
 }
 
@@ -155,7 +156,7 @@ run_processor() {
     fi
     
     # Count input images
-    IMAGE_COUNT=$(find "$INPUT_DIR" -type f \( -name "*.tiff" -o -name "*.tif" -o -name "*.png" -o -name "*.jpg" -o -name "*.jpeg" -o -name "*.bmp" \) | wc -l)
+    IMAGE_COUNT=$(find "$INPUT_DIR" -type f \( -name "*.png" -o -name "*.jpg" -o -name "*.jpeg" -o -name "*.bmp" \) | wc -l)
     print_info "Found $IMAGE_COUNT images in $INPUT_DIR"
     
     # Create output directory
@@ -176,11 +177,11 @@ run_processor() {
     echo ""
     
     # Run with timing
-    START_TIME=$(date +%s.%N)
+    START_TIME=$(date +%s%N)
     
     if $CMD; then
-        END_TIME=$(date +%s.%N)
-        ELAPSED=$(echo "$END_TIME - $START_TIME" | bc)
+        END_TIME=$(date +%s%N)
+        ELAPSED=$(awk "BEGIN{printf \"%.3f\", ($END_TIME - $START_TIME)/1e9}")
         
         echo ""
         print_success "Processing completed in ${ELAPSED}s"

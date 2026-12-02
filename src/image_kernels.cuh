@@ -18,6 +18,10 @@ __global__ void GrayscaleKernel(const unsigned char* input,
     int pixel_idx = y * width + x;
     int input_idx = pixel_idx * channels;
     
+    if (channels < 3) {  // single-channel input: already gray, copy through
+        output[pixel_idx] = input[input_idx];
+        return;
+    }
     float gray = 0.299f * input[input_idx] +
                  0.587f * input[input_idx + 1] +
                  0.114f * input[input_idx + 2];

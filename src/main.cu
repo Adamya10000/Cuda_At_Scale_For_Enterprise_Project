@@ -107,7 +107,7 @@ bool ParseArguments(int argc, char* argv[], ProgramArgs& args) {
 
 std::vector<std::string> GetImageFiles(const std::string& dir_path, int max_images = -1) {
     std::vector<std::string> image_files;
-    std::vector<std::string> extensions = {".tiff", ".tif", ".png", ".jpg", ".jpeg", ".bmp"};
+    std::vector<std::string> extensions = {".png", ".jpg", ".jpeg", ".bmp"};  // stb_image cannot decode TIFF, so the PNG copies are used
     
     try {
         for (const auto& entry : fs::directory_iterator(dir_path)) {
